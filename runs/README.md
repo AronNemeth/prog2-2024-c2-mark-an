@@ -1,49 +1,46 @@
-# 2026-12-13
+# 2026-12-14
 
 ## Inputs: 1000, Queries 20
 
 | solution           |   setup_time |   preproc_time |   run_time |
 |:-------------------|-------------:|---------------:|-----------:|
-| solution-flask     |     0.256567 |       1.00851  |   0.045108 |
-| solution-1-flask   |     0.639121 |       1.06264  |   0.126195 |
-| solution-pl        |     3.95523  |       0.100166 |   0.136764 |
-| solution-aron-mark |     0.25499  |       0.099643 |   0.138156 |
-| solution-1         |     4.35914  |       1e-06    |   0.323979 |
-| solution-2         |     0.252833 |       0.329556 |   0.464288 |
+| solution-flask     |     0.332963 |       1.00917  |   0.0709   |
+| solution-pl        |     5.45127  |       0.133473 |   0.190124 |
+| solution-aron-mark |     0.330589 |       0.13277  |   0.191471 |
+| solution-1-flask   |     1.14728  |       1.09331  |   0.261358 |
+| solution-1         |     6.66681  |       1e-06    |   0.43169  |
+| solution-2         |     0.340259 |       0.428901 |   0.989074 |
 
 ## Inputs: 10000, Queries 50
 
 | solution           |   setup_time |   preproc_time |   run_time |
 |:-------------------|-------------:|---------------:|-----------:|
-| solution-flask     |     0.255862 |       1.00843  |   0.129583 |
-| solution-aron-mark |     0.254909 |       0.10284  |   0.193487 |
-| solution-pl        |     0.258281 |       0.102949 |   0.200011 |
-| solution-1-flask   |     0.262296 |       1.00881  |   0.361752 |
-| solution-2         |     0.255898 |       0.3219   |   1.27381  |
+| solution-flask     |     0.348631 |       1.0094   |   0.166225 |
+| solution-pl        |     0.336199 |       0.134332 |   0.289791 |
+| solution-aron-mark |     0.342844 |       0.133083 |   0.291123 |
+| solution-1-flask   |     0.364739 |       1.00953  |   0.542824 |
+| solution-2         |     0.329074 |       0.420661 |   3.68738  |
 
 ## Inputs: 50000, Queries 200
 
 | solution           |   setup_time |   preproc_time |   run_time |
 |:-------------------|-------------:|---------------:|-----------:|
-| solution-flask     |     0.250708 |       1.00855  |   0.423763 |
-| solution-aron-mark |     0.255138 |       0.109124 |   0.523026 |
-| solution-pl        |     0.252751 |       0.103823 |   0.528273 |
-| solution-1-flask   |     0.257525 |       1.00857  |   2.86743  |
-| solution-2         |     0.253122 |       0.353643 |  93.0357   |
+| solution-flask     |     0.333184 |       1.00944  |   0.723723 |
+| solution-pl        |     0.334415 |       0.139529 |   0.821036 |
+| solution-aron-mark |     0.33038  |       0.139274 |   0.826095 |
+| solution-1-flask   |     0.339347 |       1.00948  |   3.98407  |
 
 ## Inputs: 250000, Queries 500
 
 | solution           |   setup_time |   preproc_time |   run_time |
 |:-------------------|-------------:|---------------:|-----------:|
-| solution-aron-mark |     0.256754 |       0.134668 |    1.81044 |
-| solution-pl        |     0.247461 |       0.132221 |    2.07538 |
-| solution-flask     |     0.257031 |       1.00844  |    2.12761 |
-| solution-1-flask   |     0.262866 |       1.00847  |   24.7002  |
+| solution-pl        |     0.331276 |       0.16618  |    2.72528 |
+| solution-aron-mark |     0.33686  |       0.265557 |    2.7592  |
+| solution-flask     |     0.329988 |       1.00956  |    3.28602 |
 
 ## Inputs: 1000000, Queries 1000
 
 | solution           |   setup_time |   preproc_time |   run_time |
 |:-------------------|-------------:|---------------:|-----------:|
-| solution-pl        |     0.257002 |       0.234421 |    11.7467 |
-| solution-aron-mark |     0.255987 |       0.180198 |    12.1933 |
-| solution-flask     |     0.253718 |       1.00855  |    15.3267 |
+| solution-aron-mark |     0.330667 |       0.284064 |    15.389  |
+| solution-pl        |     0.336354 |       0.238019 |    15.4329 |
